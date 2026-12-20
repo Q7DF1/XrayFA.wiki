@@ -31,7 +31,7 @@ Official documentation for **XrayFA** — an open-source proxy client built on [
 | [**Nodes & Subscriptions**](Nodes-and-Subscriptions) | Importing and editing nodes, latency tests, sharing, and managing subscriptions |
 | [**Routing, DNS & JSON Configs**](Routing-DNS-and-JSON) | Routing modes, per-app proxy, DNS configuration, and complete Xray JSON imports |
 | [**Protocols & Transports**](Protocols-and-Transports) | Supported proxy protocols and network transports |
-| [**Troubleshooting & FAQ**](Troubleshooting-and-FAQ) | Common issues, background keep-alive tips, and how to file an effective bug report |
+| [**Troubleshooting & Q&A**](Troubleshooting-and-FAQ) | Common Q&A (including default DoH & Developer mode), background keep-alive tips, and bug reports |
 
 ## Project & Developer Links
 

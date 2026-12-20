@@ -22,11 +22,12 @@ If only specific apps fail to connect, inspect per-app proxy settings first, the
 
 ## DNS Settings
 
-XrayFA supports both **DNS over HTTPS (DoH)** and **UDP DNS** resolvers. Misconfigured DNS can leave sites unreachable even when the VPN shows connected.
+XrayFA uses **DNS over HTTPS (DoH)** by default (`https://dns.google/dns-query`, `https://cloudflare-dns.com/dns-query`) to keep DNS encrypted and reliable across TCP-only proxies and restrictive networks.
 
-- Start with the default DNS settings and verify your node works before customizing.
-- Confirm that any custom resolver is reachable on your current network.
-- Change one setting at a time so you can easily tell what helped or broke connectivity.
+- You can customize HTTPS endpoints under **DNS over HTTPS (DoH) servers** in Settings.
+- Keep the defaults initially and verify your node works before changing resolvers.
+- Confirm that any custom resolver is reachable on your current network, and change one setting at a time.
+- If you specifically need classic **UDP DNS**, you can disable DoH via **Developer options** — see [Troubleshooting & Q&A](Troubleshooting-and-FAQ#why-is-dns-over-https-doh-enabled-by-default-and-locked-in-normal-settings).
 - Complete Xray JSON configurations keep their own `dns` section and may behave differently from standard nodes.
 
 ---

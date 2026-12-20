@@ -5,7 +5,7 @@
 - [Nodes & Subscriptions](Nodes-and-Subscriptions)
 - [Routing, DNS & JSON Configs](Routing-DNS-and-JSON)
 - [Protocols & Transports](Protocols-and-Transports)
-- [Troubleshooting & FAQ](Troubleshooting-and-FAQ)
+- [Troubleshooting & Q&A](Troubleshooting-and-FAQ)
 
 ### Project
 

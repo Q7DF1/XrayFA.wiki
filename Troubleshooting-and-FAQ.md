@@ -1,6 +1,26 @@
-# Troubleshooting & FAQ
+# Troubleshooting & Q&A
 
-## Frequently Asked Questions
+## Q&A
+
+### Why is DNS over HTTPS (DoH) enabled by default and locked in normal settings?
+
+XrayFA enables **DNS over HTTPS (DoH)** by default (`https://dns.google/dns-query`, `https://cloudflare-dns.com/dns-query`) and hides the switch from standard settings for three practical reasons:
+
+- **Protection against DNS poisoning and hijacking:** Classic UDP port 53 queries are sent in plaintext and can be easily intercepted, spoofed, or tampered with by ISPs, public Wi-Fi, or network middleboxes. DoH encrypts DNS queries over HTTPS.
+- **Compatibility with TCP-only proxies and restrictive networks:** Many proxy protocols, nodes, or local networks do not forward UDP traffic reliably (or block port 53 outright). Because DoH runs over TCP/HTTPS, DNS resolution continues to work even when UDP is unavailable.
+- **Safer defaults for everyday use:** Disabling DoH falls back to plaintext UDP DNS, which is a frequent cause of DNS leaks or "connected, but sites won't load" issues. In standard settings, you can still customize the **DNS over HTTPS (DoH) servers** list without disabling DoH itself.
+
+#### How to disable DoH (Developer mode)
+
+If your network or testing setup specifically requires a classic UDP DNS resolver, you can turn off DoH in **Developer options**:
+
+1. Open **Settings → About** and tap **Version** **7 times** consecutively to enable Developer mode.
+2. Scroll down to the newly unlocked **Developer options** section.
+3. Turn off **Use DNS over HTTPS (DoH)**.
+4. Optionally configure **UDP DNS servers** using comma-separated IPv4 or IPv6 addresses (hostnames are not accepted to prevent bootstrap loops).
+
+> [!NOTE]
+> Tapping **Exit developer mode** automatically re-enables **Use DNS over HTTPS (DoH)** and restarts the active VPN session if it was using UDP DNS.
 
 ### Connected, but unable to access websites
 
