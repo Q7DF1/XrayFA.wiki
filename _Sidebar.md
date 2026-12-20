@@ -1,11 +1,17 @@
-### 文档 / Documentation
+### Documentation
 
-- [首页 / Home](Home)
-- [简体中文](简体中文)
-- [English](English)
+- [Home](Home)
+- [Getting Started](Getting-Started)
+- [Nodes & Subscriptions](Nodes-and-Subscriptions)
+- [Routing, DNS & JSON Configs](Routing-DNS-and-JSON)
+- [Protocols & Transports](Protocols-and-Transports)
+- [Troubleshooting & FAQ](Troubleshooting-and-FAQ)
 
-### 项目 / Project
+### Project
 
-- [下载 / Downloads](https://github.com/Q7DF1/XrayFA/releases)
-- [问题反馈 / Issues](https://github.com/Q7DF1/XrayFA/issues)
+- [Repository](https://github.com/Q7DF1/XrayFA)
+- [Releases](https://github.com/Q7DF1/XrayFA/releases)
+- [F-Droid](https://f-droid.org/packages/com.android.xrayfa/)
+- [Issues](https://github.com/Q7DF1/XrayFA/issues)
+- [Contributing](https://github.com/Q7DF1/XrayFA/blob/main/CONTRIBUTING.md)
 - [CodeWiki](https://codewiki.google/github.com/q7df1/xrayfa)
